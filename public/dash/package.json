@@ -1,0 +1,116 @@
+{
+  "name": "medo-brand-dashboard",
+  "version": "2.0.0",
+  "description": "Comprehensive business management dashboard for Medo Brand - A modern, responsive web application built with Bootstrap 5",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/index.html",
+    "dev": "live-server --port=3000 --open=/index.html --watch=.",
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "sass styles.scss:styles.min.css --style compressed",
+    "build:js": "uglifyjs script.js modules.js config.js -o script.min.js",
+    "lint": "eslint *.js",
+    "lint:fix": "eslint *.js --fix",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "deploy": "npm run build && echo 'Build completed. Ready for deployment.'",
+    "clean": "rimraf dist build",
+    "serve": "http-server . -p 3000 -o",
+    "format": "prettier --write \"**/*.{js,html,css,scss,json,md}\"",
+    "validate": "npm run lint && npm run test"
+  },
+  "keywords": [
+    "dashboard",
+    "admin",
+    "bootstrap",
+    "responsive",
+    "business",
+    "management",
+    "ecommerce",
+    "inventory",
+    "orders",
+    "users",
+    "analytics",
+    "modern-ui",
+    "web-application"
+  ],
+  "author": {
+    "name": "Medo Brand Team",
+    "email": "dev@medobrand.com",
+    "url": "https://medobrand.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/medobrand/dashboard.git",
+    "directory": "dashboard"
+  },
+  "bugs": {
+    "url": "https://github.com/medobrand/dashboard/issues"
+  },
+  "homepage": "https://dashboard.medobrand.com",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "sass": "^1.69.0",
+    "uglify-js": "^3.17.4",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0",
+    "jest": "^29.7.0",
+    "http-server": "^14.1.1",
+    "rimraf": "^5.0.5"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.2",
+    "font-awesome": "^6.4.2",
+    "chart.js": "^4.4.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "config": {
+    "port": 3000,
+    "host": "localhost"
+  },
+  "files": [
+    "*.html",
+    "*.css",
+    "*.js",
+    "products/",
+    "users/",
+    "orders/",
+    "README.md",
+    "LICENSE"
+  ],
+  "directories": {
+    "src": ".",
+    "dist": "dist",
+    "docs": "docs"
+  },
+  "scripts-info": {
+    "start": "Start development server with live reload",
+    "dev": "Start development server with file watching",
+    "build": "Build production-ready assets",
+    "deploy": "Build and prepare for deployment",
+    "serve": "Serve static files locally",
+    "lint": "Run ESLint for code quality",
+    "test": "Run test suite",
+    "format": "Format code with Prettier"
+  },
+  "contributors": [
+    {
+      "name": "Medo Brand Development Team",
+      "email": "dev@medobrand.com"
+    }
+  ],
+  "funding": {
+    "type": "individual",
+    "url": "https://medobrand.com/support"
+  }
+}
